@@ -1,0 +1,17 @@
+{
+  "extName": {
+    "message": "Byrokrat"
+  },
+  "extDescription": {
+    "message": "Helps migrants fill in documents, get insurance and find work on government services"
+  },
+  "actionTitle": {
+    "message": "Open Byrokrat"
+  },
+  "commandOpenPanel": {
+    "message": "Open the Byrokrat panel"
+  },
+  "menuAskAboutSelection": {
+    "message": "Ask Byrokrat about this"
+  }
+}
